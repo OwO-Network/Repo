@@ -7,46 +7,6 @@
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
             "last_tag": "2.2.1"
-        },
-        {
-            "repo": "bdvajstudio/javdb",
-            "asset_pattern": "\\.ipa$",
-            "app_name": "JavDB",
-            "tweaks": "Nothing",
-            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "v1.9.46"
-        },
-        {
-            "repo": "Aidoku/Aidoku",
-            "asset_pattern": "\\.ipa$",
-            "app_name": "Aidoku",
-            "tweaks": "Nothing",
-            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "v0.9.1"
-        },
-        {
-            "repo": "claration/Feather",
-            "asset_pattern": "\\.ipa$",
-            "app_name": "Feather",
-            "tweaks": "Nothing",
-            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "v2.10.1"
-        },
-        {
-            "repo": "uclort/Mori",
-            "asset_pattern": "\\.ipa$",
-            "app_name": "Mori",
-            "tweaks": "Nothing",
-            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "v5.5.1-custom.1"
-        },
-        {
-            "repo": "uclort/guoapp",
-            "asset_pattern": "\\.ipa$",
-            "app_name": "\u771f\u679c\u9274",
-            "tweaks": "Nothing",
-            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "v0.2.64+71"
         }
     ]
 }
