@@ -6,7 +6,7 @@
             "app_name": "PiliPlus",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "2.2.2-pre2"
+            "last_tag": "2.2.2-pre3"
         },
         {
             "repo": "huami1314/WCLab",
@@ -14,7 +14,7 @@
             "app_name": "WCLab",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": ""
+            "last_tag": "v2.0.5"
         },
         {
             "repo": "missuo/MitmCat",
@@ -22,7 +22,7 @@
             "app_name": "MitmCat",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": ""
+            "last_tag": "v1.1.1"
         },
         {
             "repo": "Lakr233/Asspp",
@@ -30,7 +30,7 @@
             "app_name": "Asspp",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": ""
+            "last_tag": "4.2.2"
         },
         {
             "repo": "missuo/kumone",
@@ -38,7 +38,7 @@
             "app_name": "Kumone",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": ""
+            "last_tag": "v0.4.2"
         },
         {
             "repo": "missuo/VVeboFix",
@@ -46,7 +46,7 @@
             "app_name": "VVebo",
             "tweaks": "VVeboFix",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": ""
+            "last_tag": "v1.0.0"
         },
         {
             "repo": "missuo/FlareDNS",
@@ -54,7 +54,7 @@
             "app_name": "FlareDNS",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": ""
+            "last_tag": "unsigned-latest"
         }
     ]
 }
