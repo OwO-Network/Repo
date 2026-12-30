@@ -7,6 +7,54 @@
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
             "last_tag": "2.2.2-pre2"
+        },
+        {
+            "repo": "huami1314/WCLab",
+            "asset_pattern": "^WCLab_.*\\.ipa$",
+            "app_name": "WCLab",
+            "tweaks": "Nothing",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
+        },
+        {
+            "repo": "missuo/MitmCat",
+            "asset_pattern": "^MitmCat-sideload\\.ipa$",
+            "app_name": "MitmCat",
+            "tweaks": "Nothing",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
+        },
+        {
+            "repo": "Lakr233/Asspp",
+            "asset_pattern": "^Asspp\\.ipa$",
+            "app_name": "Asspp",
+            "tweaks": "Nothing",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
+        },
+        {
+            "repo": "missuo/kumone",
+            "asset_pattern": "^Kumone-iOS-.*\\.ipa$",
+            "app_name": "Kumone",
+            "tweaks": "Nothing",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
+        },
+        {
+            "repo": "missuo/VVeboFix",
+            "asset_pattern": "_Fixed-.*\\.ipa$",
+            "app_name": "VVebo",
+            "tweaks": "VVeboFix",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
+        },
+        {
+            "repo": "missuo/FlareDNS",
+            "asset_pattern": "^FlareDNS-unsigned\\.ipa$",
+            "app_name": "FlareDNS",
+            "tweaks": "Nothing",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
         }
     ]
 }
