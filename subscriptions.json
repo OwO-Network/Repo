@@ -7,6 +7,14 @@
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
             "last_tag": "2.2.2-pre2"
+        },
+        {
+            "repo": "huami1314/WCLab",
+            "asset_pattern": "^WCLab_.*\\.ipa$",
+            "app_name": "WCLab",
+            "tweaks": "Nothing",
+            "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
+            "last_tag": ""
         }
     ]
 }
