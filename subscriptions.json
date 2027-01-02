@@ -6,7 +6,7 @@
             "app_name": "PiliPlus",
             "tweaks": "Nothing",
             "name_template": "{app_name}_{version}_{tweaks}_@repo.owo.network.ipa",
-            "last_tag": "2.2.2-pre3"
+            "last_tag": "2.2.2"
         },
         {
             "repo": "huami1314/WCLab",
